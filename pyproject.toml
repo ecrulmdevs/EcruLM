@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecrulm"
+version = "0.1.0"
+description = "Token velocity and holder behavior engine"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "ecru-dev" }]
+keywords = ["crypto", "on-chain", "token-velocity", "whale-tracking", "defi"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-cov"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ecru*"]
