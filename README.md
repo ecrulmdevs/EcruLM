@@ -1,5 +1,7 @@
 <div align="center">
 
+> `$ECRULM : DYjLeqKa1Z4wbf5kDh8sZ4GqaPnsnWFWjbAPV2z5pump`
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,100:d97706&height=200&section=header&text=EcruLM&fontSize=58&fontColor=f9fafb&fontAlignY=38&desc=Token%20Velocity%20%26%20Holder%20Behavior%20Engine&descAlignY=58&descSize=18" width="100%"/>
 
 [![Tests](https://github.com/ecru-dev/EcruLM/actions/workflows/test.yml/badge.svg)](https://github.com/ecru-dev/EcruLM/actions)
